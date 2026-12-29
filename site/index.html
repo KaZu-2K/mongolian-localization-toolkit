@@ -29,7 +29,7 @@
         <p><strong>Install:</strong> PyPI publication is pending. Save the <a href="https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.1/mongolian_localization_toolkit-0.1.1-py3-none-any.whl">v0.1.1 wheel</a> in your catalog folder and run these PowerShell commands there:</p>
         <pre><code>py -3.11 -m venv .venv
 $wheel = ".\mongolian_localization_toolkit-0.1.1-py3-none-any.whl"
-$expected = "1312bc37d020b68d9642dd16c096775b765bec6becf8a7c0ab58328438da2c72"
+$expected = "83f5d381adb75f81326e86186fd1929508bbcf2957eb1264a85392458c8ef75f"
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $wheel).Hash.ToLowerInvariant() -ne $expected) { throw "SHA-256 mismatch" }
 .\.venv\Scripts\python.exe -m pip install --no-index --no-deps $wheel
 .\.venv\Scripts\mnloc.exe --help</code></pre>

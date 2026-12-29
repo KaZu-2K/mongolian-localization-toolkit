@@ -44,7 +44,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
-      - run: python -m pip install --disable-pip-version-check --no-index --no-deps "https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.1/mongolian_localization_toolkit-0.1.1-py3-none-any.whl#sha256=1312bc37d020b68d9642dd16c096775b765bec6becf8a7c0ab58328438da2c72"
+      - run: python -m pip install --disable-pip-version-check --no-index --no-deps "https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.1/mongolian_localization_toolkit-0.1.1-py3-none-any.whl#sha256=83f5d381adb75f81326e86186fd1929508bbcf2957eb1264a85392458c8ef75f"
       - run: mnloc validate source.json translations/mn.json --locale mn
 ```
 
