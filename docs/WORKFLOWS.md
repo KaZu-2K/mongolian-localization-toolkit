@@ -26,7 +26,7 @@ The sample has quoted multiline cells and a reordered positional placeholder. Th
 
 ## Consumer CI
 
-After installing the released package, a consumer repository can add a read-only check:
+Until PyPI publication is available, a consumer repository can install the exact released wheel with its SHA-256 pin and add a read-only check:
 
 ```yaml
 name: Localization QA
@@ -44,9 +44,9 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
-      - run: python -m pip install mongolian-localization-toolkit==0.1.0
+      - run: python -m pip install --disable-pip-version-check --no-index --no-deps "https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.0/mongolian_localization_toolkit-0.1.0-py3-none-any.whl#sha256=4d3bed8ebff96a36aed7989907d13d27ad5c4d2a9247b14e34f38d20cc04a537"
       - run: mnloc validate source.json translations/mn.json --locale mn
 ```
 
-The example is format-agnostic about the consumer's export step; it runs only the tested validator against checked-in files.
+The example is format-agnostic about the consumer's export step; it runs only the tested validator against checked-in files. The install line was exercised from the public v0.1.0 wheel in a fresh Python 3.11 virtual environment. Replace it with the versioned PyPI install after that package is published.
 

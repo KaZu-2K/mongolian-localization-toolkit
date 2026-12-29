@@ -9,17 +9,19 @@ Localization data combines translated text with keys, placeholders, markup, and 
 ## Install
 
 Python 3.11 or newer is required. The runtime has no third-party dependencies.
+PyPI publication is pending. Install the verified v0.1.0 wheel from the GitHub release:
 
 ```powershell
-py -m pip install mongolian-localization-toolkit
-mnloc --help
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --no-index --no-deps "https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.0/mongolian_localization_toolkit-0.1.0-py3-none-any.whl#sha256=4d3bed8ebff96a36aed7989907d13d27ad5c4d2a9247b14e34f38d20cc04a537"
+.\.venv\Scripts\mnloc.exe --help
 ```
 
 From a source checkout:
 
 ```powershell
-py -m pip install -e ".[dev]"
-py -m unittest discover -s tests -v
+py -3.11 -m pip install -e ".[dev]"
+py -3.11 -m unittest discover -s tests -v
 ```
 
 ## Five-minute workflow
@@ -29,15 +31,15 @@ py -m unittest discover -s tests -v
 3. Check coverage before handing the catalog to the next tool.
 
 ```powershell
-mnloc validate examples/source.json examples/mn.json --locale mn
+.\.venv\Scripts\mnloc.exe validate examples/source.json examples/mn.json --locale mn
 Locale: mn | translated: 4/4 (100.00%) | errors: 0 | warnings: 0
 No structural issues found.
 
-mnloc validate examples/source.json examples/broken-mn.json --locale mn
+.\.venv\Scripts\mnloc.exe validate examples/source.json examples/broken-mn.json --locale mn
 Locale: mn | translated: 4/4 (100.00%) | errors: 1 | warnings: 0
 error placeholder_mismatch [welcome]: source and translation placeholders differ
 
-mnloc coverage examples/source.json examples/mn.json
+.\.venv\Scripts\mnloc.exe coverage examples/source.json examples/mn.json
 4/4 translated (100.00%); missing: 0; extra: 0
 ```
 
@@ -46,8 +48,8 @@ Fixing `welcome` by restoring `{name}` makes validation clean. The command never
 For a Godot-style locale-column CSV subset:
 
 ```powershell
-mnloc validate examples/godot-source.csv examples/godot-mn.csv --locale mn --source-locale en
-mnloc validate examples/godot-source.csv examples/godot-broken-mn.csv --locale mn --source-locale en --format json
+.\.venv\Scripts\mnloc.exe validate examples/godot-source.csv examples/godot-mn.csv --locale mn --source-locale en
+.\.venv\Scripts\mnloc.exe validate examples/godot-source.csv examples/godot-broken-mn.csv --locale mn --source-locale en --format json
 ```
 
 The CSV fixtures demonstrate columns `keys,en` and `keys,mn`, quoted commas, reordered positional placeholders, and multiline text. `examples/godot-table.csv` is a single locale-column table: pass the same file as both source and translation so `--source-locale en` and `--locale mn` select distinct columns. This is a format-only example; a Godot engine import was not part of the CLI contract.
