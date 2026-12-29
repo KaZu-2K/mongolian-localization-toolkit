@@ -1,0 +1,6 @@
+{
+  "welcome": "Welcome, {name}!",
+  "coins": "You have %1$d coins.",
+  "formatting": "<b>Ready</b> — 100%%; literal {{name}}.",
+  "multiline": "First line\nSecond line"
+}

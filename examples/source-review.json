@@ -1,0 +1,10 @@
+{
+  "location.title": {
+    "text": "Mountain's Womb",
+    "context": "synthetic geographic landmark name"
+  },
+  "medical.line": {
+    "text": "The womb contracts.",
+    "context": "synthetic medical description of an anatomical organ"
+  }
+}

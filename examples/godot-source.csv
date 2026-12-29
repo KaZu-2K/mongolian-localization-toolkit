@@ -1,0 +1,5 @@
+keys,en,context
+welcome,"Welcome, {name}!",main menu greeting
+press_key,"Press %1$s after %2$s.",button instruction
+multiline,"First line
+Second line",dialogue excerpt

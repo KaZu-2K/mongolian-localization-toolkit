@@ -1,0 +1,6 @@
+keys,en,mn,context
+welcome,"Welcome, {name}!","Тавтай морил, {name}!",main menu greeting
+press_key,"Press %1$s after %2$s.","%2$s-ийн дараа %1$s дарна уу.",button instruction
+multiline,"First line
+Second line","Эхний мөр
+Хоёр дахь мөр",synthetic multiline sample
