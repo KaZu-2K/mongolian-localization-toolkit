@@ -48,8 +48,8 @@ h2 { margin-top: 0; line-height: 1.25; }
 .subtitle { color: var(--muted); margin-top: 0.4rem; }
 nav { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin-top: 1.25rem; }
 
-main { display: grid; gap: 1rem; }
-section { padding: clamp(1.1rem, 3vw, 2rem); border: 1px solid var(--border); border-radius: 1rem; background: var(--panel); }
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; min-width: 0; }
+section { min-width: 0; padding: clamp(1.1rem, 3vw, 2rem); border: 1px solid var(--border); border-radius: 1rem; background: var(--panel); }
 .intro { border-left: 0.35rem solid var(--accent); }
 .editors, .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .editor { min-width: 0; }
@@ -87,6 +87,7 @@ button:hover { filter: brightness(1.08); }
 .cards article { padding: 1rem; border: 1px solid var(--border); border-radius: 0.75rem; }
 .cards h3 { margin-top: 0; }
 .table-wrap { overflow-x: auto; }
+pre { max-width: 100%; overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; text-align: left; }
 caption { padding: 0.5rem 0; color: var(--muted); text-align: left; }
 th, td { padding: 0.6rem 0.8rem; border: 1px solid var(--border); }
