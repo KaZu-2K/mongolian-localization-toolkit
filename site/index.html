@@ -17,7 +17,7 @@
       <p class="subtitle">Mongol localization QA toolkit</p>
       <nav aria-label="Project links">
         <a href="https://github.com/KaZu-2K/mongolian-localization-toolkit">Source code</a>
-        <a href="https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/tag/v0.1.0">Release v0.1.0</a>
+        <a href="https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/tag/v0.1.1">Release v0.1.1</a>
         <a href="https://github.com/KaZu-2K/mongolian-localization-toolkit/blob/main/README.mn.md">Монгол quick start</a>
       </nav>
     </header>
@@ -26,10 +26,10 @@
       <section class="intro" aria-labelledby="intro-title">
         <h2 id="intro-title">Catch damaged placeholders before a build</h2>
         <p>Compare source and translation keys, then review missing values and placeholder mismatches. The browser demo stays on this page and does not upload or save what you type.</p>
-        <p><strong>Install:</strong> PyPI publication is pending. Save the <a href="https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.0/mongolian_localization_toolkit-0.1.0-py3-none-any.whl">v0.1.0 wheel</a> in your catalog folder and run these PowerShell commands there:</p>
+        <p><strong>Install:</strong> PyPI publication is pending. Save the <a href="https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.1/mongolian_localization_toolkit-0.1.1-py3-none-any.whl">v0.1.1 wheel</a> in your catalog folder and run these PowerShell commands there:</p>
         <pre><code>py -3.11 -m venv .venv
-$wheel = ".\mongolian_localization_toolkit-0.1.0-py3-none-any.whl"
-$expected = "4d3bed8ebff96a36aed7989907d13d27ad5c4d2a9247b14e34f38d20cc04a537"
+$wheel = ".\mongolian_localization_toolkit-0.1.1-py3-none-any.whl"
+$expected = "1312bc37d020b68d9642dd16c096775b765bec6becf8a7c0ab58328438da2c72"
 if ((Get-FileHash -Algorithm SHA256 -LiteralPath $wheel).Hash.ToLowerInvariant() -ne $expected) { throw "SHA-256 mismatch" }
 .\.venv\Scripts\python.exe -m pip install --no-index --no-deps $wheel
 .\.venv\Scripts\mnloc.exe --help</code></pre>

@@ -2,7 +2,7 @@
 
 This roadmap describes possible work, not a promise of delivery.
 
-## Current gaps at v0.1.0
+## Current gaps at v0.1.1
 
 - PyPI publication is pending; the verified GitHub release wheel is the current installation route.
 - The CLI supports flat JSON and locale-column CSV. Gettext PO and Godot engine import are not supported or verified.

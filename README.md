@@ -9,11 +9,9 @@ Localization data combines translated text with keys, placeholders, markup, and 
 ## Install
 
 Python 3.11 or newer is required. The runtime has no third-party dependencies.
-PyPI publication is pending. Install the verified v0.1.0 wheel from the GitHub release:
+PyPI publication is pending. Download the v0.1.1 wheel from the [GitHub release](https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/tag/v0.1.1) and follow the [installation guide](docs/INSTALL.md), which checks the published SHA-256 before installation. After installing:
 
 ```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --no-index --no-deps "https://github.com/KaZu-2K/mongolian-localization-toolkit/releases/download/v0.1.0/mongolian_localization_toolkit-0.1.0-py3-none-any.whl#sha256=4d3bed8ebff96a36aed7989907d13d27ad5c4d2a9247b14e34f38d20cc04a537"
 .\.venv\Scripts\mnloc.exe --help
 ```
 
